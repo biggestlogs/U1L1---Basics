@@ -1,0 +1,23 @@
+/* Palette */
+:root{
+    --dark: #580f0f; /* headings, header, links */
+    --light: rgb(500, 210, 900); /* tinted boxes, footer */
+    --background: #926e69; /* the page */
+}
+
+body {
+    
+    background-image: url()
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-size: cover;
+    background-attatchment: fixed;
+}
+
+p{
+    font-size: 18px;
+}
+
+h2{
+    color: var(--dark)
+}
